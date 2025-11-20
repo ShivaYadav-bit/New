@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assiment</title>
+    <style>
+.logo{
+    cursor: pointer;
+    height: 40px;
+    width: 60px;
+    margin-bottom: -25px;
+    margin-left: 30px;
+}
+.nav{
+    height: 10vh;
+    width: 1300px;
+    border-radius: 12px;
+    background-color: white;
+}
+nav a{
+    font-size: 15px;
+    background-color: white;
+    color: rgb(0, 0, 0);
+    font-weight: 40;
+    transition: 1.2 ease-in-out;
+    font-family: 'Times New Roman', Times, serif;
+    border-bottom: 3px;
+    margin-left: 100px;
+    text-decoration: none;
+}
+nav a:hover{
+    color: #69fd6c;
+    text-decoration: none;
+}
+.img{
+    padding: 25px 15px;
+    height: 50px;
+    width: 40px;
+    margin-top: -87px;
+}
+.img2{
+    height: 350px;
+    width: 1260px;
+    margin-left: 0px;
+    margin-right: 0px;
+    background-color: black;
+}
+.im2{
+    height: 30px;
+    overflow: hidden;
+    width: 17px;
+    margin-top: -100px;
+    display: inline-block;
+    margin-left: 1000px;
+}
+body{
+        background-color: #97b497;
+}
+.body a{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+    margin-left: 500px;
+    color: #00ff04;
+    text-decoration: none;
+}
+.body a:hover{
+    color: #397539;
+    text-decoration: underline;
+}
+.body h1{
+    margin-left: 400px;
+}
+.cart{
+    height: 40px;
+    width: 30px;
+    margin-top: -50px;
+    margin-left: 1030px;
+    display: inline-block;
+}
+.owner{
+    height: 30px;
+    display: inline-block;
+    width: 25px;
+    margin-left: 1080px;
+    margin-top: -100px;
+
+}
+.what{
+    width: 30px;
+    height: 30px;
+    margin-top: -100px;
+    margin-left: 1200px;  
+}
+.div1{
+    margin-bottom: 200px;
+    margin-left: 90px;
+    background-color: rgb(180, 200, 193);
+    border-radius: 20px;
+    height: 400px;
+    width: 320px;
+    overflow: hidden;
+
+}
+.div1 h3{
+    margin-left: 110px;
+    margin-top: 24px;
+}
+.div1:hover{
+    width: 320px;
+    height: 400px;
+    border: 1px solid rgb(129, 144, 107);
+
+}
+.div-img{
+    width: 321px;
+    height: 250px;
+}
+.div-img:hover{
+    height: 254px;
+    width: 325px;
+}
+.div2{
+    margin-left: 480px;
+    background-color: rgb(180, 200, 193);
+    border-radius: 20px;
+    height: 400px;
+    margin-top: -590px;
+    width: 320px;
+    overflow: hidden;
+
+}
+.div2:hover{
+    width: 321px;
+    height: 400px;
+    border: 1px solid rgb(129, 144, 107);
+}
+.div2 h3{
+    margin-left: 110px;
+    margin-top: 24px;
+}
+.div-img2{
+    width: 321px;
+    height: 250px;
+}
+.div3{
+    margin-left: 870px;
+    background-color:  rgb(180, 200, 193);
+    border-radius: 20px;
+    height: 400px;
+    margin-top: -380px;
+    border-radius: 20px;
+    width: 320px;
+}
+.div3:hover{
+    height: 400px;
+    border: 1px solid rgb(129, 144, 107);
+    width: 321px;
+}
+.div-img3{
+    border-radius: 20px;
+    width: 321px;
+    height: 250px;
+}
+.div-img3:hover{
+    width: 322px;
+    height: 251px;
+}
+.new{
+    border-radius: 8px;
+    height: 514px;
+    width: 250px;
+    overflow: hidden;
+    background-color: white;
+    margin-left: 658px;
+    margin-top: -514px;
+}
+.new2{
+    border-radius: 8px;
+    height: 514px;
+    width: 250px;
+    overflow: hidden;
+    background-color: white;
+    margin-left: 70px;
+    margin-top: 80px;
+}
+.oil{
+    width: 70px;
+    margin-left: 80px;
+    height: 200px;
+}
+.oil2{
+    height: 200px;
+    width: 260px;
+
+}
+.oil3{
+    height: 180px;
+    width: 90px;
+    margin-left: 90px;
+}
+.oil4{
+    width: 250px;
+    height: 180px;
+
+}
+.btn{
+    text-decoration: none;
+    margin-left: 60px;
+    margin-right: -30px;
+    margin-top: -50px;
+    background-color: rgb(91, 149, 91);
+    border-radius: 5px;
+    height: 30px;
+    width: 150px;
+    border: none;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: white;
+}
+.btn:hover{
+    width: 160px;
+    background-color: #ffb300;
+
+
+}
+.new3{
+    border-radius: 8px;
+    height: 514px;
+    width: 250px;
+    overflow: hidden;
+    background-color: white;
+    margin-left: 370px;
+    margin-top: -512px;
+}
+.new4{
+    border-radius: 8px;
+    height: 514px;
+    width: 250px;
+    overflow: hidden;
+    background-color: white;
+    margin-left: 950px;
+    margin-top: -517px;
+}
+.new5{
+    height: 514px;
+    width: 250px;
+    margin-left: 70px;
+    border-radius: 8px;
+    background-color: white;
+    margin-top: 70px;
+}
+.btn2{
+    color: white; 
+    background-color: #5e8c60;
+    height: 25px;
+    margin-left: 10px;
+    margin-top: 5px;
+    width: 95px;
+    border: 2px solid rgb(178, 163, 163);
+    text-decoration: none;
+    border: none;
+    border-radius: 10px;
+
+}
+.btn2:hover{
+    border: 2px solid rgb(108, 100, 100) ;
+    width: 100px;
+}
+.btn3{
+    margin-left: 600px;
+    width: 190px;
+    height: 40px;
+    background-color: rgb(255, 196, 0);
+    color: white;
+    overflow: hidden;
+    border: transparent;
+    border-radius: 17px;
+
+}
+.corn{
+    margin-left: 670px;
+    margin-bottom: -107px;
+}
+.hr{
+    color: #00ff04;
+    height: 2px;
+    border: transparent;
+    background-color: darkgreen;
+}
+
+.pre{
+    margin-left: 580px;
+    color: #1c541d;
+
+}
+.pre1{
+    margin-left: 400px;
+    font-size: 42px;
+}
+.pre-content{
+    height: 514px;
+    width: 250px;
+    margin-left: 70px;
+    border-radius: 8px;
+    background-color: white;
+    margin-top: 70px;
+}
+
+.corn1{
+    margin-left: 70px;
+    height: 25px;
+    margin-bottom: -10px;
+    width: 20px;
+}
+.corn2{
+    margin-left: 1100px;
+    height: 25px;
+    margin-top: -50px;
+    width: 20px;
+}
+.pre2{
+    border-radius: 8px;
+    height: 514px;
+    width: 250px;
+    overflow: hidden;
+    background-color: white;
+    margin-left: 350px;
+    margin-top: -512px;
+
+}
+.btn4{
+    color: white; 
+    background-color: rgb(255, 196, 0);
+    height: 25px;
+    margin-left: 10px;
+    margin-top: 5px;
+    width: 95px;
+    border: 2px solid rgb(178, 163, 163);
+    text-decoration: none;
+    border: none;
+    border-radius: 10px;
+}
+.btn4:hover{
+    border: 2px solid rgb(108, 100, 100) ;
+    width: 100px;
+}
+.div-content1{
+    height: 350px;
+    border-radius: 8px;
+    width: 300px;
+    margin-left: 90px;
+    background-color: rgb(239, 233, 233);
+}
+.div-content2{
+    margin-left: 30px;
+    margin-right: 25px;
+    border-radius: 12px;
+    background-color: #e4e6e4;
+}
+.div-content3{
+    height: 350px;
+    border-radius: 8px;
+    width: 300px;
+    margin-top: -350px;
+    margin-left: 430px;
+    background-color: rgb(239, 233, 233);
+
+}
+.div-content4{
+    margin-left: 30px;
+    margin-right: 25px;
+    border-radius: 12px;
+    background-color: #e4e6e4;
+
+}
+.div-content5{
+    height: 350px;
+    border-radius: 8px;
+    width: 300px;
+    margin-top: -350px;
+    margin-left: 775px;
+    background-color: rgb(239, 233, 233);
+
+}
+.div-content6{
+    margin-left: 30px;
+    margin-right: 25px;
+    border-radius: 12px;
+    background-color: #e4e6e4;
+
+}
+.customer2{
+    width: 40px;
+    height: 50px;
+    border: 2px solid green;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: white;
+    margin-left: 30px;
+    margin-bottom: -40PX;
+}
+.time-offer{
+    height: 700px;
+    width: 1100px;
+    border-radius: 18px;
+    background-color: rgb(255, 85, 0);
+    margin-left: 50px;
+    margin-right: 120px;
+}
+.time-offer1{
+    height: 350px;
+    width: 232px;
+    margin-left: 30px;
+    border-radius: 8px;
+    background: transparent;
+    backdrop-filter: blur(100px);
+    border: 1px solid white;
+    margin-top: 70px;
+    background-color: rgb(243, 90, 13);
+    backface-visibility: 0px;
+
+}
+.time-offer-img{
+    width: 200px;
+    border-radius: 8px;
+    height: 190px;
+    margin-left: 20px;
+    margin-top: 30px;
+
+}
+.time-offer2{
+    height: 350px;
+    width: 232px;
+    margin-top: -355px;
+    margin-left: 270px;
+    border-radius: 8px;
+    background: transparent;
+    backdrop-filter: blur(100px);
+    border: 1px solid white;
+    background-color: rgb(243, 90, 13);
+    backface-visibility: 0px;
+}
+.time-1{
+    height: 70px;
+    border-radius: 12px;
+    width: 1040px;
+    color: white;
+    margin-left: -800px;
+    background-color: rgb(165, 63, 12) ;
+}
+.timer1{
+    margin-left: 820px;
+    height: 30px;
+    color: black;
+    border-radius: 7px;
+    margin-top: -30px;
+    width: 30px;
+    background-color: white;
+
+}
+.timer2{
+    margin-left: 860px;
+    height: 30px;
+    color: black;
+    border-radius: 7px;
+    margin-top: -49px;
+    width: 30px;
+    background-color: white;
+}
+.timer3{
+    margin-left: 900px;
+    height: 30px;
+    color: black;
+    border-radius: 7px;
+    margin-top: -49px;
+    width: 30px;
+    background-color: white;
+
+}
+.timer4{
+    margin-left: 940px;
+    height: 30px;
+    color: black;
+    border-radius: 7px;
+    margin-top: -49px;
+    width: 30px;
+    background-color: white;
+}
+.warning{
+    height: 30px;
+    background-color: rgb(165, 63, 12);
+    width: 1035px;
+    border-radius: 8px;
+}
+.shop{
+    width: 150px;
+    border-radius: 8px;
+    height: 30px;
+    background-color: #fffefb;
+
+}
+.shield{
+    text-decoration: none;
+    margin-left: 260px;
+    margin-top: -100px;
+    height: 30px;
+    width: 220px;
+    border: none;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(0, 0, 0);
+}
+.shield1{
+    text-decoration: none;
+    margin-left: 430px;
+    margin-top: -52px;
+    height: 30px;
+    width: 220px;
+    border: none;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(0, 0, 0);
+}
+.shield2{
+    text-decoration: none;
+    margin-left: 605px;
+    margin-top: -52px;
+    height: 30px;
+    width: 220px;
+    border: none;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(0, 0, 0);
+}
+
+
+
+    </style>
+    </head>
+<body>
+        <nav class="nav">
+              <img src="aa4.png" alt="" class="logo">
+            <a href="#">Home</a>
+            <a href="#">Categories</a>
+            <a href="#">Product </a>
+            <a href="#">About us</a>
+            <a href="#">Certificate</a>
+            <a href="#">Contact Us</a>
+            <a href="#"><img src="search2.png" alt="" class="im2"></a>
+            <a href="#"><img src="cart.png" alt="" class="cart"> </a>
+            <a href="#"><img src="owner.png" alt="" class="owner"></a>
+        </nav>
+    </header>
+
+    <div>
+        <img src="a .png" alt="" class="img2">
+        <a href="#"><img src="whatsapp.png" alt="" class="what" style="margin-top: -40px;"></a>
+    </div>
+    <div class="body">
+        <a href="#">Product categories</a>
+        <h1>Explore Our Wide Range</h1><br><br>
+    </div>
+    <div class="div1">
+        <img src="div1.png" alt="" class="div-img">
+        <h3>Cold Pressed Yellow</h3>
+        <h3 style="margin-left: 130px; margin-top: -17px;">Mustard Oil</h3>
+        <p style="margin-left: 130px; color: grey; margin-top: -8px; font-size: 20px;">2 Product </p>  
+    </div>
+    <div class="div2">
+        <a href="#"><img src="div2.png" alt="" class="div-img2"></a>
+        <h3>Cold Pressed Black</h3>
+        <h3 style="margin-left: 130px; margin-top: -17px;">Mustard Oil</h3>
+        <p style="margin-left: 130px; color: grey; margin-top: -8px; font-size: 20px;">4 Product </p>  
+
+    </div>
+     <div class="div3">
+        <a href="#"><img src="div3.png" alt="" class="div-img3"></a>
+        <h3 style="margin-left: 90px;">Prayag Vaidik Chakki</h3>
+        <h3 style="margin-left: 130px; margin-top: -17px;">Sattu</h3>
+        <p style="margin-left: 130px; color: grey; margin-top: -8px; font-size: 20px;">0 Product </p>  
+
+    </div><br> <br><br><hr style="color: black; height: 3px; background-color: white;">
+    <h2 style="margin-left: 600px; color:greenyellow ;">Featured Products</h2>
+    <h1 style="margin-left: 250px; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size: 50px;">Prayag Agro's Premium Oil Collection</h1>
+    <!--<div class="new">
+        <a href="#"><img src="oil.png" alt="" class="oil2"></a>
+        <h3 style="margin-left: 40px;">2ltr. Cold Pressed Yellow</h3>
+        <h3 style="margin-left: 50px; margin-top: -10px;"> Mustard Oil</h3>
+        <img src="rate.png" alt="" style="margin-left: 20px; height: 20px; width: 100px; margin-top: -7px;">
+        <h2 style="margin-left: 10px; color: #78c57a;">Rs. 688.00 </h2> <del style="color: #4a514a; margin-left: 10px; margin-top: -20px;">Rs. 860.00</del>
+        <p style="margin-left: 10px; text-align: center;  background-color: rgb(255, 77, 0); color: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin-right: 125px; border-radius: 9px; "> 35.00% OFF</p>
+        <img src="#" alt="">
+        <a href="#"><button class="btn"> Add to cart</button></a>
+    </div>-->
+
+
+    <div class="new2">
+                <button class="btn2">⭐Featured</button>
+        <a href="#"><img src="5ltr.png" alt="" class="oil2"></a>
+        <h3 style="margin-left: 40px;">5ltr. Cold Pressed Black</h3>
+        <h3 style="margin-left: 50px; margin-top: -10px;"> Mustard Oil</h3>
+        <img src="rate.png" alt="" style="margin-left: 20px; height: 20px; width: 100px; margin-top: -7px;">
+        <h2 style="margin-left: 10px; color: #78c57a;">Rs. 1,332.50 </h2> <del style="color: #4a514a; margin-left: 10px; margin-top: -20px;">Rs.2,500.00</del>
+        <p style="margin-left: 10px; text-align: center;  background-color: rgb(255, 77, 0); color: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin-right: 125px; border-radius: 9px; "> 35.00% OFF</p>
+        <img src="#" alt="">
+        <a href="#"><button class="btn"> Add to cart</button></a>
+    </div>
+       <div class="new3">
+                <button class="btn2">⭐Featured</button>
+        <a href="#"><img src="oil.png" alt="" class="oil"></a>
+        <h3 style="margin-left: 40px;">2ltr. Cold Pressed Yellow</h3>
+        <h3 style="margin-left: 50px; margin-top: -10px;"> Mustard Oil</h3>
+        <img src="rate.png" alt="" style="margin-left: 20px; height: 20px; width: 100px; margin-top: -7px;">
+        <h2 style="margin-left: 10px; color: #78c57a;">Rs. 688.00 </h2> <del style="color: #4a514a; margin-left: 10px; margin-top: -20px;">Rs. 860.00</del>
+        <p style="margin-left: 10px; text-align: center;  background-color: rgb(255, 77, 0); color: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin-right: 125px; border-radius: 9px; "> 35.00% OFF</p>
+        <img src="#" alt="">
+        <a href="#"><button class="btn"> Add to cart</button></a>
+    </div>
+    <div class="new">
+        <button class="btn2">⭐Featured</button>
+        <a href="#"><img src="pure5ltr.png" alt="" class="oil2"></a>
+        <h3 style="margin-left: 40px;">5ltr. Cold Pressed Yellow</h3>
+        <h3 style="margin-left: 50px; margin-top: -10px;"> Mustard Oil</h3>
+        <img src="rate.png" alt="" style="margin-left: 20px; height: 20px; width: 100px; margin-top: -7px;">
+        <h2 style="margin-left: 10px; color: #78c57a;">Rs. 1,332.50 </h2> <del style="color: #4a514a; margin-left: 10px; margin-top: -20px;">Rs.2,500.00</del>
+        <p style="margin-left: 10px; text-align: center;  background-color: rgb(255, 77, 0); color: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin-right: 125px; border-radius: 9px; "> 35.00% OFF</p>
+        <img src="#" alt="">
+        <a href="#"><button class="btn"> Add to cart</button></a>
+    </div>
+        <div class="new4">
+        <button class="btn2">⭐Featured</button>
+        <a href="#"><img src="til1.png" alt="" class="oil3"></a>
+        <h3 style="margin-left: 40px;">5ltr. Cold Pressed Yellow</h3>
+        <h3 style="margin-left: 50px; margin-top: -10px;"> Mustard Oil</h3>
+        <img src="rate.png" alt="" style="margin-left: 20px; height: 20px; width: 100px; margin-top: -7px;">
+        <h2 style="margin-left: 10px; color: #78c57a;">Rs. 1,332.50 </h2> <del style="color: #4a514a; margin-left: 10px; margin-top: -20px;">Rs.2,500.00</del>
+        <p style="margin-left: 10px; text-align: center;  background-color: rgb(255, 77, 0); color: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin-right: 125px; border-radius: 9px; "> 35.00% OFF</p>
+        <a href="#"><button class="btn"> <strong> Add to cart </strong></button></a>
+    </div>
+        <div class="new5">
+        <button class="btn2">⭐Featured</button>
+        <a href="#"><img src="til.png" alt="" class="oil4"></a>
+        <h3 style="margin-left: 40px;">5ltr. Cold Pressed Yellow</h3>
+        <h3 style="margin-left: 50px; margin-top: -10px;"> Mustard Oil</h3>
+        <img src="rate.png" alt="" style="margin-left: 20px; height: 20px; width: 100px; margin-top: -7px;">
+        <h2 style="margin-left: 10px; color: #78c57a;">Rs. 1,332.50 </h2> <del style="color: #4a514a; margin-left: 10px; margin-top: -20px;">Rs.2,500.00</del>
+        <p style="margin-left: 10px; text-align: center;  background-color: rgb(255, 77, 0); color: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin-right: 125px; border-radius: 9px; "> 35.00% OFF</p>
+        <a href="#"><button class="btn"> <strong> Add to cart </strong></button></a>
+    </div><br><br><br>
+    <img src="corn.png" alt="" class="corn">
+    <a href="#"> <button class="btn3"><strong>VIEW ALL PRODUCTS</strong></button></a><br><br><br><hr class="hr"> <br><br><br>
+<div class="premium">
+    <img src="corn.png" alt="" class="corn1">
+    <img src="corn.png" alt="" class="corn2">
+<h2 class="pre"><strong>Premimum Quality</strong></h2>
+<p class="pre1"><strong>Cold Pressed Mustard Oil Collection</strong></p>
+</div>
+<div class="pre-content">
+    <button class="btn4"><strong>⭐Organic</strong></button>
+        <a href="#"><img src="5ltr.png" alt="" class="oil4"></a>
+        <h3 style="margin-left: 40px;">5ltr. Cold Pressed Yellow</h3>
+        <h3 style="margin-left: 50px; margin-top: -10px;"> Mustard Oil</h3>
+        <img src="rate.png" alt="" style="margin-left: 20px; height: 20px; width: 100px; margin-top: -7px;">
+        <h2 style="margin-left: 10px; color: #78c57a;">Rs. 2,071.00 </h2> <del style="color: #4a514a; margin-left: 10px; margin-top: -20px;">Rs.2,500.00</del>
+        <p style="margin-left: 10px; text-align: center;  background-color: rgb(255, 77, 0); color: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin-right: 125px; border-radius: 9px; "> 35.00% OFF</p>
+        <a href="#"><button class="btn"> <strong> Add to cart </strong></button></a>
+</div>
+<!--<div class="pre-content2">
+    <button class="btn4"><strong>⭐Organic</strong></button>
+    <a href="#"><img src="5ltr.png" alt="" class="oil4"></a>
+    <h3 style="margin-left: 40px;">5ltr. Cold Pressed Yellow</h3>
+    <h3 style="margin-left: 50px; margin-top: -10px;"> Mustard Oil</h3>
+    <img src="rate.png" alt="" style="margin-left: 20px; height: 20px; width: 100px; margin-top: -7px;">
+    <h2 style="margin-left: 10px; color: #78c57a;">Rs. 535.80 </h2> <del style="color: #4a514a; margin-left: 10px; margin-top: -20px;">Rs.564.00</del>
+    <p style="margin-left: 10px; text-align: center;  background-color: rgb(255, 77, 0); color: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin-right: 125px; border-radius: 9px; "> 35.00% OFF</p>
+    <a href="#"><button class="btn"> <strong> Add to cart </strong></button></a>
+</div>-->
+<div class="pre2">
+        <button class="btn4">⭐Organic</button>
+        <a href="#"><img src="til.png" alt="" class="oil4"></a>
+        <h3 style="margin-left: 40px;">5ltr. Cold Pressed Yellow</h3>
+        <h3 style="margin-left: 50px; margin-top: -10px;"> Mustard Oil</h3>
+        <img src="rate.png" alt="" style="margin-left: 20px; height: 20px; width: 100px; margin-top: -7px;">
+        <h2 style="margin-left: 10px; color: #78c57a;">Rs. 1,332.50 </h2> <del style="color: #4a514a; margin-left: 10px; margin-top: -20px;">Rs.2,500.00</del>
+        <p style="margin-left: 10px; text-align: center;  background-color: rgb(255, 77, 0); color: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin-right: 125px; border-radius: 9px; "> 35.00% OFF</p>
+        <a href="#"><button class="btn"> <strong> Add to cart </strong></button></a>
+</div>
+<br><br><br><br><a href="#"> <button class="btn3"><strong>VIEW ALL MUSTARD OIL</strong></button></a><br><br><br><br><hr class="hr">
+<h3 class="pre"><strong>TESTIMONIALS</strong></h3>
+<p class="pre1"><strong>What Our Costomer Say</strong></p><br><br><br><br>
+<div class="div-content1"><br><br>
+    <div class="div-content2">
+        <h3><br>
+"The after-sales service is <br>
+exceptional. Whenever I need <br>
+assistance, their team is <br>
+always ready to help <br>
+promptly." <br>
+        </h3><br>
+    </div>
+    <img src="customer1.png" alt="" class="customer2"><br><br>
+    <h2 style="margin-left: 100px; margin-top: -30px;">Priya Singh</h2>
+    <h4 style="margin-left: 100px; margin-top: -17px; color: rgb(165, 165, 165);">Crop Farmer</h4>
+</div>
+<div class="div-content3"><br><br>
+    <div class="div-content4">
+        <h3><br>
+           "Excellent customer service <br>
+and high-quality products. <br>
+Their irrigation systems have <br>
+made a huge difference in our <br>
+water consumption." <br>
+        </h3><br>
+    </div>
+    <img src="customer2.png" alt="" class="customer2"><br><br>
+    <h2 style="margin-left: 100px; margin-top: -30px;">Suresh Kumar</h2>
+    <h4 style="margin-left: 100px; margin-top: -17px; color: rgb(165, 165, 165);">Agricultural Consultant</h4>
+</div>
+<div class="div-content5"><br><br>
+    <div class="div-content6">
+        <h3><br>
+"The agricultural equipment <br>
+from Prayag Agro has <br>
+significantly improved our <br>
+farm's productivity. Their <br>
+products are durable and <br>
+efficient." <br>
+        </h3><br>
+    </div>
+    <img src="customer3.png" alt="" class="customer2"><br><br>
+    <h2 style="margin-left: 100px; margin-top: -30px;">Suresh Kumar</h2>
+    <h4 style="margin-left: 100px; margin-top: -17px; color: rgb(165, 165, 165);">Agricultural Consultant</h4>
+</div> <br><br><br><br><br>
+<div class="time-offer">
+    <h1 style="margin-left: 70px; margin-bottom: -20px; color: white;"><strong>💥Flash Sale - Premium Mustard Oil</strong></h1> <br>
+    <h3 style="margin-left: 70px; margin-bottom: -20px; color: white;">Limited time offer on cold-pressed oils</h3>
+    <div class="time-offer1">
+        <div>
+        <img src="pre.png" alt="" class="time-offer-img">
+        <h3 style="margin-left: 20px; color: white;">5ltr Cold Pressed B...</h3>
+        <h5 style="margin-left: 85px; color: white; margin-top: -20px;">litre</h5>
+        <p style="margin-left: 20px; color: white;"><del>Rs. 2,050</del></p>
+        <h4 style="margin-left: 90px; margin-top: -35px; color: #ffb300;"> <strong>Rs. 1,351</strong></h4>
+    </div><br>
+        <div class="time-offer2">
+        <img src="1ltr.png" alt="" class="time-offer-img">
+        <h3 style="margin-left: 20px; color: white;">1ltr Cold Pressed Yel..</h3>
+        <h5 style="margin-left: 85px; color: white; margin-top: -20px;">litre</h5>
+        <p style="margin-left: 20px; color: white;"><del>Rs. 564</del></p>
+        <h4 style="margin-left: 90px; margin-top: -35px; color: #ffb300;"> <strong>Rs. 536</strong></h4><br>
+        
+        <div class="time-offer2">
+        <img src="5ltr2.png" alt="" class="time-offer-img">
+        <h3 style="margin-left: 20px; color: white;">5ltr Cold Pressed Yel..</h3>
+        <h5 style="margin-left: 85px; color: white; margin-top: -20px;">litre</h5>
+        <p style="margin-left: 20px; color: white;"><del>Rs. 2,180</del></p>
+        <h4 style="margin-left: 90px; margin-top: -35px; color: #ffb300;"> <strong>Rs. 2,071</strong></h4><br>
+                <div class="time-offer2">
+        <img src="1ltr2.png" alt="" class="time-offer-img">
+        <h3 style="margin-left: 20px; color: white;">1ltr Cold Pressed Bla..</h3>
+        <h5 style="margin-left: 85px; color: white; margin-top: -20px;">litre</h5>
+        <p style="margin-left: 20px; color: white;"><del>Rs. 480</del></p>
+        <h4 style="margin-left: 90px; margin-top: -35px; color: #ffb300;"> <strong>Rs. 456</strong></h4><br><br>
+        <div class="time-1"><br> 
+            <h3 style="margin-top: -7px; margin-left: 12px;">🕓Sale End in </h3> 
+            <div class="timer1">
+                <h3 style="margin-left: 4px; margin-bottom: -5px;">02</h3>
+            </div>
+            <div class="timer2">
+                <h3 style="margin-left: 4px; margin-bottom: -5px;">02</h3>
+            </div>
+            <div class="timer3">
+                <h3 style="margin-left: 4px; margin-bottom: -5px;">03</h3>
+            </div>
+            <div class="timer4">
+                <h3 style="margin-left: 4px; margin-bottom: -5px;">03</h3>
+            </div>
+                <div class="warning">
+        <h4 style="margin-left: 20px;">⚠  25% stocks left</h4>
+    </div>
+    <div class="shop">
+        <h3 style="margin-left: 20px; color: rgb(255, 115, 0);">
+            🛒Shop Now
+        </h3>
+    </div>
+    <div>
+   <h3 style="margin-top: -25px; margin-left: 170px;"> 👨‍👨‍👦 127+bought today </h3>
+    </div>
+    </div> 
+    </div>
+    </div>
+</div><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<div>
+<div class="shield"><h5>🛡Money Back Guarantee</h5></div>
+<div class="shield1"><h5>🚛Free Shipping Rs. 999+</h5></div>
+<div class="shield2"><h5>⭐4.8/5 Rating </h5></div>
+</div>
+</body>
+</html>
